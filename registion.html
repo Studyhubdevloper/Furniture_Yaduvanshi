@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Website title-->
+    <title>E-Commerce</title>
+    <!--linked all css file-->
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+   
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial;
+        }
+
+        
+        .registration-section{
+            padding: 60px 0;
+        }
+        .outer{
+             height: 100vh;
+            width: 100%;
+            background: linear-gradient(to bottom,var(--sixth-color),rgb(238, 244, 241));
+
+        }
+
+        .register-box {
+            width: 400px;
+            background: white;
+            padding: 35px;
+            margin: auto;
+            border-radius: 12px;
+            box-shadow: 0px 0px 15px #cfcfcf;
+        }
+
+        .register-box h2 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .register-box form label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+        }
+
+        .register-box form input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #999;
+            border-radius: 5px;
+        }
+
+        .register-box button {
+            width: 100%;
+            background: #000;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 25px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .register-box button:hover {
+            background: #444;
+        }
+
+        .login-text {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .login-text a {
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <!----loader section start-->
+    <div class="loader" id="loader">
+    </div>
+    <!---loader section end-->
+    <div id="content" style="display:none;">
+        <!--header section start-->
+        <header class="header " id="header">
+            <div class="max-width">
+                <div class="header-inner">
+                    <div class="logo">
+                        <div class="logo-image">
+                            <a class="logo-link" href="index.html">
+                                <span>F</span><i class="fa-solid fa-couch"></i><span>rnit</span><i
+                                    class="fa-solid fa-couch"></i><span>ure</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="navbar">
+                        <nav class="nav-list">
+                            <a href="index.html" class="nav-link">Home</a>
+                            <a href="shop.html" class="nav-link">Shop</a>
+                            <a href="aboutus.html" class="nav-link">About Us</a>
+                            <a href="service.html" class="nav-link">Service</a>
+                            <a href="blog" class="nav-link">Blog</a>
+                            <a href="contact.html" class="nav-link">Contact</a>
+                            <a href="" class="nav-link"><i class="fa-regular fa-user"></i></a>
+                            <a href="cart.html" class="nav-link"><i class="fa-solid fa-cart-shopping"></i></a>
+
+                        </nav>
+                    </div>
+                    <i class="fa-solid bars fa-bars"></i>
+
+                </div>
+            </div>
+        </header>
+        <div class="side-menu" id="sideMenu">
+            <i class="fa-solid fa-xmark close-btn" id="closeBtn"></i>
+            <nav class="side-nav">
+                <a href="index.html" class="side-link">Home</a>
+                <a href="shop.html" class="side-link">Shop</a>
+                <a href="aboutus.html" class="side-link">About Us</a>
+                <a href="service.html" class="side-link">Service</a>
+                <a href="blog.html" class="side-link">Blog</a>
+                <a href="contact.html" class="side-link">Contact</a>
+            </nav>
+        </div>
+        <!--header section end-->
+        <!--main section start-->
+        <main class="main-section">
+            <!--hero section start-->
+              <section class="registration-section">
+            <div class="outer">
+            <div class="max-width">
+
+                <div class="register-box">
+                    <h2>Create Your Account</h2>
+
+                    <form>
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Enter your name" required>
+
+                        <label>Email</label>
+                        <input type="email" placeholder="Enter your email" required>
+
+                        <label>Phone Number</label>
+                        <input type="text" placeholder="Enter your phone number" required>
+
+                        <label>Password</label>
+                        <input type="password" placeholder="Create password" required>
+
+                        <label>Confirm Password</label>
+                        <input type="password" placeholder="Confirm password" required>
+
+                        <button type="submit">Register</button>
+
+                        <p class="login-text">
+                            Already have an account? <a href="login.html">Login</a>
+                        </p>
+
+                    </form>
+                </div>
+            </div>
+            </div>
+        </section>
+            <!--- hero section end -->
+            <!--footer section start-->
+        <footer class="footer">
+            <div class="upperfooter">
+                <div class="max-width">
+                    <div class="footer-inner">
+                        <div class="footer-content footer-brand">
+                            <div class="logo">
+                                <div class="logo-image">
+                                    <a class="logo-link" href="index.html">
+                                        <span>F</span><i class="fa-solid fa-couch"></i><span>rnit</span><i
+                                            class="fa-solid fa-couch"></i><span>ure</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <p>
+                                Furniture includes movable objects like chairs, tables,
+                                and beds that support human activities such as seating, sleeping, and storage.
+                                It can be made from materials like wood, metal, or plastic
+                                and ranges from simple designs to elaborate pieces for residential or commercial use.
+                                Furniture is product that add grace and beauty to our house.
+
+                            </p>
+                            <div class="footer-social-icon">
+                                <div class="icon"> <i class="fa-brands fa-facebook-f"></i></div>
+                                <div class="icon"> <i class="fa-brands fa-instagram"></i></div>
+                                <div class="icon"> <i class="fa-brands fa-linkedin"></i></div>
+                                <div class="icon"><i class="fa-brands fa-youtube"></i> </div>
+
+                            </div>
+                        </div>
+                        <div class="footer-content quick-link">
+                            <h3>Quick Link</h3>
+                            <a href="aboutus.html" class="f-link">About</a>
+                            <a href="service.html" class="f-link">Services</a>
+                            <a href="blog.html" class="f-link">Blog</a>
+                            <a href="contact.html" class="f-link">Contact</a>
+                            <a href="" class="f-link">Site Map</a>
+                        </div>
+                        <div class="footer-content quick-support">
+                            <h3>Quick Support</h3>
+                            <a href="" class="f-Link">Support</a>
+                            <a href="" class="f-Link">Knowledge Base</a>
+                            <a href="" class="f-Link">Live chat</a>
+
+                        </div>
+                        <div class="footer-content quick-update">
+                            <h3>Quick-Update</h3>
+                            <a href="" class="f-Link">Jobs</a>
+                            <a href="" class="f-Link">News</a>
+                            <a href="" class="f-Link">Our Item</a>
+                            <a href="" class="f-Link">Leadership</a>
+                            <a href="" class="f-Link">Privacy Policy</a>
+                        </div>
+                        <div class="footer-content address-info">
+                            <h3>Address Info.</h3>
+                            <address> <i class="fa-solid fa-location-dot"></i>In front of Rajarshi Dashrath Rajkiya
+                                Medical College,
+                                Darshan Nagar, Kushmaha, Ayodhya, Uttar Pradesh 224135</address>
+                            <a href="mailto:upasanayadav002@gmail.com"><i
+                                    class="fa-solid fa-envelope"></i>upasanayadav002@gmail.com</a>
+                            <a href="tel:9369229573"><i class="fa-solid fa-phone"></i>9369229573</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bfooter">
+                <div class="max-width">
+
+                </div>
+            </div>
+        </footer>
+    </div>
+    <!--footer section end-->
+
+      
+    <!--link all js file-->
+    <script src="js/jquery-3.4.1.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
+
+
